@@ -44,7 +44,8 @@ layout: default
                 <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
               </h3>
               {% if post.citation %}
-                <p class="publication-citation">{{ post.citation }}</p>
+                {% assign cited_title = post.title | append: ". " %}
+                <p class="publication-citation">{{ post.citation | remove: cited_title }}</p>
               {% endif %}
               {% if post.paperurl or post.preprinturl %}
                 <div class="publication-links">

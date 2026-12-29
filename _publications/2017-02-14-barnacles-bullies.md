@@ -6,7 +6,7 @@ excerpt: 'This paper investigates the suitability of a castrating barnacle paras
 date: 2017-02-14
 venue: 'Theortical Ecology'
 paperurl: 'http://dx.doi.org/10.1007/s12080-017-0332-5'
-citation: 'Bateman, A.W., Buttenschön, A., Erickson, K.D., Marculis, N.G. <i>Theor Ecol</i> (2017) 10: 305.'
+citation: 'Bateman, A.W., Buttenschön, A., Erickson, K.D., Marculis, N.G. Barnacles vs bullies: modelling biocontrol of the invasive European green crab using a castrating barnacle parasite. <i>Theor Ecol</i> (2017) 10: 305.'
 ---
 **Abstract:** Invasive species raise concern around the globe, and much empirical and
 theoretical research effort has been devoted to their management.

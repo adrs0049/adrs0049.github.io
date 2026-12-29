@@ -6,7 +6,7 @@ date: 2019-08-16
 venue: 'Journal of Mathematical Biology'
 excerpt: 'Correlated random walks (CRW) have been explored in many settings, most notably in the motion of individuals in a swarm or flock. But some subcellular systems such as growth or disassembly of bio-polymers can also be described with similar models and understood using related mathematical methods. Here we consider two examples of growing cytoskeletal elements, actin and microtubules.'
 paperurl: 'https://doi.org/10.1007/s00285-019-01416-6'
-citation: 'Buttenschön, A. & Edelstein-Keshet, L. <i>J. Math. Biol.</i> (2019)'
+citation: 'Buttenschön, A. & Edelstein-Keshet, L. Correlated random walks inside a cell: actin branching and microtubule dynamics. <i>J. Math. Biol.</i> (2019)'
 ---
 
 **Abstract:** Correlated random walks (CRW) have been explored in many settings,
